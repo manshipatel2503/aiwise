@@ -1,0 +1,20 @@
+{
+  "name": "@org/frontend",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "projectType": "application",
+    "tags": ["scope:frontend"],
+    "targets": {
+      "serve": {
+        "dependsOn": ["@org/backend:serve"]
+      },
+      "dev": {
+        "dependsOn": ["@org/backend:serve"]
+      },
+      "preview": {
+        "dependsOn": ["build", "@org/backend:serve"]
+      }
+    }
+  }
+}
